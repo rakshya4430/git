@@ -1,0 +1,8 @@
+ls
+git init
+touch filename
+git add filename
+git status
+git commit -m "message"
+git remote -u origin master/main
+git push
